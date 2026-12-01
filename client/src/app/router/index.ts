@@ -6,6 +6,7 @@ const router = createRouter({
         { path: '/login', component: () => import('@/pages/login/LoginPage.vue') },
         { path: '/register', component: () => import('@/pages/register/RegisterPage.vue') },
         { path: '/', component: () => import('@/pages/main/MainPage.vue') },
+        { path: '/:pathMatch(.*)*', component: () => import('@/pages/not-found/NotFound.vue') },
     ],
 })
 

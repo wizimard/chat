@@ -1,0 +1,13 @@
+{
+    "language": {
+        "label": "Language",
+        "en": "English",
+        "ru": "Русский"
+    },
+    "pages": {
+        "main": { "title": "Home Page" },
+        "login": { "title": "Login Page" },
+        "register": { "title": "Register Page" },
+        "notFound": { "title": "Not Found Page" }
+    }
+}
