@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-import { SUPPORTED_LOCALES, isSupportedLocale, setLocale } from '@/app/locale'
+import { SUPPORTED_LOCALES, isSupportedLocale, setLocale } from '@/shared/locale'
 
 const { t, locale } = useI18n()
 

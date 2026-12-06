@@ -1,0 +1,69 @@
+{
+    "language": {
+        "label": "Язык",
+        "en": "English",
+        "ru": "Русский"
+    },
+    "features": {
+        "login": {
+            "title": "С возвращением",
+            "subtitle": "Войдите в аккаунт, чтобы продолжить",
+            "fields": {
+                "email": { "label": "Email", "placeholder": "you{'@'}example.com" },
+                "password": { "label": "Пароль", "placeholder": "Введите пароль" }
+            },
+            "submit": "Войти",
+            "noAccount": "Нет аккаунта?",
+            "registerLink": "Зарегистрироваться",
+            "errors": {
+                "email": {
+                    "required": "Введите email",
+                    "invalid": "Введите корректный email",
+                    "max": "Email слишком длинный"
+                },
+                "password": {
+                    "required": "Введите пароль",
+                    "min": "Пароль должен содержать минимум {min} символов",
+                    "max": "Пароль должен содержать не более {max} символов"
+                }
+            }
+        },
+        "register": {
+            "title": "Создайте аккаунт",
+            "subtitle": "Зарегистрируйтесь, чтобы начать общение",
+            "fields": {
+                "email": { "label": "Email", "placeholder": "you{'@'}example.com" },
+                "password": { "label": "Пароль", "placeholder": "Придумайте пароль" },
+                "confirmPassword": {
+                    "label": "Подтверждение пароля",
+                    "placeholder": "Повторите пароль"
+                }
+            },
+            "submit": "Зарегистрироваться",
+            "haveAccount": "Уже есть аккаунт?",
+            "loginLink": "Войти",
+            "errors": {
+                "email": {
+                    "required": "Введите email",
+                    "invalid": "Введите корректный email",
+                    "max": "Email слишком длинный"
+                },
+                "password": {
+                    "required": "Введите пароль",
+                    "min": "Пароль должен содержать минимум {min} символов",
+                    "max": "Пароль должен содержать не более {max} символов"
+                },
+                "confirmPassword": {
+                    "required": "Подтвердите пароль",
+                    "mismatch": "Пароли не совпадают"
+                }
+            }
+        }
+    },
+    "pages": {
+        "main": { "title": "Главная страница" },
+        "login": { "title": "Страница входа" },
+        "register": { "title": "Страница регистрации" },
+        "notFound": { "title": "Страница не найдена" }
+    }
+}
